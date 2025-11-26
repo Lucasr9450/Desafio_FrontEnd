@@ -41,6 +41,58 @@ nav ul li a {
     border-radius: 12px;
 }
 
-.banner{
-    width: 100%
+.banner {
+    width: 100%;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+}
+
+.cima {
+    display: flex;
+    padding: 20px;
+    gap: 20%;
+}
+
+#marvel {
+    width: 40%;
+    border-radius: 135px;
+}
+
+.marvel {
+    background-color: #FF9FC5;
+    padding: 20px;
+    border-radius: 12px;
+    height: 230px;
+}
+
+.marvel h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #602540;
+}
+
+.baixo {
+    display: flex;
+    padding: 20px;
+    gap: 30px
+}
+
+.dc {
+    background-color: #FF9FC5;
+    padding: 20px;
+    border-radius: 12px;
+    height: 250px;
+}
+.dc h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #602540;
+}
+
+#dc {
+    width: 60%;
+    border-radius: 135px;
 }
